@@ -1,0 +1,28 @@
+# Build and packaging
+dist/
+build/
+*.spec
+*.exe
+*.dll
+*.pdb
+*.exp
+*.lib
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs, screenshots, backups, secrets
+*.log
+*.png
+backup_*/
+.env
+.env.*
+
+# Keep only the branding assets
+!assets/skny_labs_logo_transparent.png
+!assets/skny_labs_logo_dark_ui.png
+!assets/skny_labs.ico
