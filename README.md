@@ -4,6 +4,8 @@ Open-source Windows storage visualizer from [SKNY LABS](https://github.com/SknyP
 
 Storage Atlas scans a drive, maps where space is used, and shows real disk, partition, and system-file information. It is read-only: it does not delete files.
 
+![SKNY LABS Storage Atlas overview with a preview of the Windows storage visualizer](assets/examples/storage-atlas-overview.jpg)
+
 ## Features
 
 - Parallel folder scanner with a synced folder tree and a metallic cushion-shaded treemap
@@ -18,6 +20,12 @@ Storage Atlas scans a drive, maps where space is used, and shows real disk, part
 - CSV and JSON report export
 - Right-click actions to drill into a folder, open it in File Explorer, copy the full path, or open a terminal there
 - Header button that opens the SKNY LABS GitHub profile: https://github.com/SknyP3t3
+
+### Storage Map example
+
+![Illustrated Storage Map with a folder tree on the left, allocation details at the top, and a colored treemap below](assets/examples/storage-map.png)
+
+Larger rectangles in the treemap represent more disk space. Select a folder in the tree to explore how its contents contribute to that total.
 
 ## Comparison with TreeSize
 
